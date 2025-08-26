@@ -1,0 +1,24 @@
+import random
+
+def guess_number():
+    number = random.randint(1, 100)
+    attempts = 0
+    print('Welcome to Number Guess Game!')
+    print('I have picked a number from range 1 - 100.')
+
+    while True:
+        guess = int(input('Your number: '))
+        attempts += 1
+
+        if guess < number:
+            print('too small')
+
+        elif guess > number:
+            print('too big')
+        else:
+            print(f'Success! It is number {number}')
+            print(f'You have guessed {attempts} times.')
+            break
+            
+if __name__ == "__main__":
+    guess_number()
